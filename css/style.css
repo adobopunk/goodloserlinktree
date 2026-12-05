@@ -274,39 +274,6 @@ body {
 	border-color: var(--gl-red);
 }
 
-/* Filled red highlight (WA Voter Tools): red pill, paper text, turns navy on hover */
-.link-btn--highlight {
-	background: var(--gl-red);
-	border-color: var(--gl-red);
-	color: var(--gl-paper);
-}
-
-.link-btn--highlight:hover,
-.link-btn--highlight:focus-visible {
-	background: var(--gl-navy);
-	border-color: var(--gl-navy);
-	color: var(--gl-paper);
-}
-
-.link-group summary.link-btn--highlight {
-	--pico-accordion-close-summary-color: var(--gl-paper);
-	--pico-accordion-open-summary-color: var(--gl-paper);
-	--pico-accordion-active-summary-color: var(--gl-paper);
-}
-
-.link-btn--highlight .chevron {
-	background: var(--gl-paper);
-}
-
-.link-btn--highlight .chevron::before {
-	border-color: var(--gl-red);
-}
-
-.link-group summary.link-btn--highlight:hover .chevron::before,
-.link-group summary.link-btn--highlight:focus-visible .chevron::before {
-	border-color: var(--gl-navy);
-}
-
 /* Respect reduced motion for the disclosure too */
 @media (prefers-reduced-motion: reduce) {
 	.chevron,
